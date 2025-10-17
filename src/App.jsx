@@ -107,7 +107,7 @@ function App() {
         <div className={`right-panel ${isCollapsed ? "expanded" : ""}`}>
           <div className="video-container">
             <video autoPlay loop muted playsInline>
-              <source src="/videobg/angelofficialbg.mp4" type="video/mp4" />
+              <source src="/videobg/17october.mp4" type="video/mp4" />
             </video>
             <div className="video-overlay"></div>
           </div>
